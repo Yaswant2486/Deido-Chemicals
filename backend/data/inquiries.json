@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "mock_36s76g7uj",
+    "name": "Aakash Mehta",
+    "company": "Jamshedpur Heavy Engineering",
+    "email": "aakash@jhe.com",
+    "phone": "+91 9988776655",
+    "inquiryType": "Bulk Quotation",
+    "productOfInterest": null,
+    "message": "Hello, we require a quotation for 5,000 litres of Deido EcoShield-Bio Anti-Rust Oil for shipping to Jamshedpur.",
+    "createdAt": "2026-06-23T08:02:55.040Z",
+    "updatedAt": "2026-06-23T08:02:55.043Z"
+  },
+  {
+    "_id": "mock_hizprprf6",
+    "name": "Aakash Mehta",
+    "company": "Jamshedpur Heavy Engineering",
+    "email": "aakash@jhe.com",
+    "phone": "+91 9988776655",
+    "inquiryType": "Bulk Quotation",
+    "productOfInterest": null,
+    "message": "Hello, we require a quotation for 5,000 litres of Deido EcoShield-Bio Anti-Rust Oil for shipping to Jamshedpur.",
+    "createdAt": "2026-06-23T08:04:42.794Z",
+    "updatedAt": "2026-06-23T08:04:42.797Z"
+  }
+]

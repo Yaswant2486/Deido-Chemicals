@@ -1,0 +1,241 @@
+[
+  {
+    "_id": "60d21b4667d0d8992e610c81",
+    "name": "Deido Cut-200 (Bio-degradable Cutting & Grinding Fluid)",
+    "sku": "DD-CT-200",
+    "category": "Cutting & Grinding Oils",
+    "shortDescription": "Eco-friendly, water-soluble cutting fluid providing exceptional cooling and lubricating properties.",
+    "longDescription": "Deido Cut-200 is a premium bio-degradable water-soluble cutting fluid engineered for heavy-duty machining, turning, and grinding of ferrous and non-ferrous alloys. Formulated from natural esters, it reduces heat buildup, increases tool life, and poses zero hazard to operators.",
+    "features": [
+      "Excellent lubrication and cooling efficiency",
+      "High biostability preventing fluid degradation",
+      "Chlorine and formaldehyde-free formulation",
+      "Gentle on operator skin, low foaming characteristics"
+    ],
+    "specifications": {
+      "viscosityAt40C": "8.5 cSt",
+      "flashPoint": "Non-flammable",
+      "density": "0.95 g/cm³",
+      "rustProtectionPeriod": "Inter-process (1-2 Weeks)",
+      "biodegradability": "82%"
+    },
+    "image": "/images/products/cut-200.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "_id": "60d21b4667d0d8992e610c82",
+    "name": "Deido Roll-500 (Steel Cold Rolling Lubricant)",
+    "sku": "DD-RL-500",
+    "category": "Rolling Oils & Temper Rolling Fluids",
+    "shortDescription": "High-stability cold rolling emulsion concentrate for carbon and stainless steels.",
+    "longDescription": "Deido Roll-500 is formulated for cold rolling steel sheets. It provides outstanding film strength under extreme rolling pressures, preventing sheet scratches, reducing roll wear, and leaving a clean, paintable surface finish post-annealing.",
+    "features": [
+      "Outstanding load-bearing oil film strength",
+      "Leaves minimal ash residue during annealing processes",
+      "Excellent emulsion stability in hard water conditions",
+      "Highly filterable, ensuring long fluid life"
+    ],
+    "specifications": {
+      "viscosityAt40C": "45.0 cSt (Concentrate)",
+      "flashPoint": "> 180°C",
+      "density": "0.92 g/cm³",
+      "rustProtectionPeriod": "Temporary (Pre-annealing)",
+      "biodegradability": "65%"
+    },
+    "image": "/images/products/roll-500.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "_id": "60d21b4667d0d8992e610c83",
+    "name": "Deido Plast-100 (Hot & Cold Forging Release Fluid)",
+    "sku": "DD-PL-100",
+    "category": "Plastic Processing Oils",
+    "shortDescription": "Water-based graphite-free die release lubricant for steel hot forging.",
+    "longDescription": "Deido Plast-100 is a high-performance die release lubricant designed for metal molding, hot forging, and extrusion processing. It forms an insulating protective coating on dies, reducing friction and facilitating easy part ejection.",
+    "features": [
+      "Graphite-free, promoting a clean factory floor environment",
+      "Excellent die cooling and release characteristics",
+      "Extends die life by reducing thermal fatigue",
+      "Non-toxic, water-dilutable concentrate"
+    ],
+    "specifications": {
+      "viscosityAt40C": "15.0 cSt",
+      "flashPoint": "Non-flammable",
+      "density": "1.05 g/cm³",
+      "rustProtectionPeriod": "N/A",
+      "biodegradability": "90%"
+    },
+    "image": "/images/products/plast-100.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "_id": "60d21b4667d0d8992e610c85",
+    "name": "Deido RustShield-400 (Solvent-Based Anti-Rust Oil)",
+    "sku": "DD-RS-400",
+    "category": "Rust Preventive Oils & Metal Cleaning Agents",
+    "shortDescription": "Premium dewatering solvent-based anti-rust oil for medium-to-long term protection of steel components.",
+    "longDescription": "Deido RustShield-400 is a high-performance, solvent-dispersed corrosion preventive oil with exceptional dewatering characteristics. It rapidly displaces moisture from metal surfaces, leaving an ultra-thin, highly protective greasy film. Ideal for protection during transit, export shipping, and indoor storage of components, sheets, bearings, and machined parts.",
+    "features": [
+      "Rapid moisture displacement (dewatering property)",
+      "Ultra-thin protective film (does not interfere with precision measurements)",
+      "Easily removable with mild alkaline cleaners or solvents",
+      "Resistant to acid fume environments and fingerprint corrosion",
+      "Up to 18 months of indoor protection"
+    ],
+    "specifications": {
+      "viscosityAt40C": "4.2 cSt",
+      "flashPoint": "62°C",
+      "density": "0.81 g/cm³",
+      "rustProtectionPeriod": "12-18 Months (Indoor)",
+      "biodegradability": "45%"
+    },
+    "image": "/images/products/rustshield-400.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "_id": "60d21b4667d0d8992e610c87",
+    "name": "Deido EcoShield-Bio (Bio-based Biodegradable Rust Preventive)",
+    "sku": "DD-ES-BIO",
+    "category": "Rust Preventive Oils & Metal Cleaning Agents",
+    "shortDescription": "100% bio-derived, highly biodegradable anti-rust oil designed for ecological compliance and operator safety.",
+    "longDescription": "Deido EcoShield-Bio represents our state-of-the-art commitment to green technology. Formulated entirely from renewable, plant-based esters, it offers an eco-responsible alternative to petroleum-based rust preventives. It forms a resilient, self-healing protective barrier on steel parts and possesses high flash points for ultimate factory safety. Recommended for environment-sensitive projects and export shipments.",
+    "features": [
+      "92% biodegradable within 28 days (OECD 301B test method)",
+      "Zero VOCs (Volatile Organic Compounds) to safeguard operators and the atmosphere",
+      "Extremely high flash point (>220°C) eliminating warehouse fire risks",
+      "Formulated from renewable agricultural feedstock",
+      "Excellent salt spray resistance and humidity cabinet performance"
+    ],
+    "specifications": {
+      "viscosityAt40C": "22.0 cSt",
+      "flashPoint": "> 220°C",
+      "density": "0.91 g/cm³",
+      "rustProtectionPeriod": "12 Months (Indoor Protected)",
+      "biodegradability": "92%"
+    },
+    "image": "/images/products/ecoshield-bio.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "_id": "60d21b4667d0d8992e610c8a",
+    "name": "Deido EcoClean-50 (Bio-degradable Alkaline Metal Cleaner)",
+    "sku": "DD-EC-50",
+    "category": "Rust Preventive Oils & Metal Cleaning Agents",
+    "shortDescription": "Highly concentrated water-soluble biodegradable degreaser and metal surface cleaner.",
+    "longDescription": "Deido EcoClean-50 is a multi-purpose, water-soluble, biodegradable alkaline cleaner designed to clean metal parts prior to anti-rust application or subsequent operations. It efficiently removes cutting oils, rust preventives, shop dirt, and greases from steel, copper, and aluminum parts without corroding or staining the metal surface.",
+    "features": [
+      "98% biodegradable and completely free of phosphates, silicates, and VOCs",
+      "Excellent cleaning efficiency at low ambient temperatures, saving heating costs",
+      "Extends wash bath life via superior oil rejection characteristics",
+      "Leaves a short-term temporary passivation film to prevent flash rust",
+      "Safe on ferrous and non-ferrous alloys"
+    ],
+    "specifications": {
+      "viscosityAt40C": "1.1 cSt",
+      "flashPoint": "Non-flammable",
+      "density": "1.02 g/cm³",
+      "rustProtectionPeriod": "Temporary (Inter-process)",
+      "biodegradability": "98%"
+    },
+    "image": "/images/products/ecoclean-50.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "_id": "60d21b4667d0d8992e610c8d",
+    "name": "Deido Quench-300 (Premium Metal Quenching Oil)",
+    "sku": "DD-QH-300",
+    "category": "Heat Treatment Oils & Fluids",
+    "shortDescription": "High thermal stability fast-quenching oil for uniform steel hardness.",
+    "longDescription": "Deido Quench-300 is a premium paraffinic quenching oil blended with additive packages to ensure rapid heat transfer during heat treatment. It minimizes distortion and cracking in carbon and alloy steels, ensuring uniform structural hardness.",
+    "features": [
+      "Fast cooling rate through vapor phase stage",
+      "High flash point and thermal oxidation resistance",
+      "Leaves minimal staining or deposit residue on quenched components",
+      "Low volatility reducing evaporation losses"
+    ],
+    "specifications": {
+      "viscosityAt40C": "30.0 cSt",
+      "flashPoint": "210°C",
+      "density": "0.87 g/cm³",
+      "rustProtectionPeriod": "Temporary (Quenching stage)",
+      "biodegradability": "50%"
+    },
+    "image": "/images/products/quench-300.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "_id": "60d21b4667d0d8992e610c88",
+    "name": "Deido TurbineGuard-GE (Green Energy Wind Turbine Gearbox Oil)",
+    "sku": "DD-TG-GE",
+    "category": "Green Energy Lubricants",
+    "shortDescription": "Ultra-premium synthetic industrial gear oil engineered for offshore/onshore wind turbine gearboxes.",
+    "longDescription": "Deido TurbineGuard-GE is a supreme-performance synthetic gear lubricant designed specifically for the extreme loading, low-speed startup, and hostile moisture environments of wind turbine gearboxes. Providing outstanding micro-pitting resistance, wear protection, and foam control, it extends maintenance intervals and maximizes energy production in green energy facilities.",
+    "features": [
+      "Exceptional resistance to micropitting (flange/gear protection)",
+      "High viscosity index for reliable cold-start and high-temperature performance",
+      "Rapid water separation prevents corrosion in high-humidity wind applications",
+      "Extended drain intervals up to 5-7 years, lowering turbine operational costs",
+      "Highly compatible with turbine seal elastomers and internal coatings"
+    ],
+    "specifications": {
+      "viscosityAt40C": "320.0 cSt",
+      "flashPoint": "260°C",
+      "density": "0.86 g/cm³",
+      "rustProtectionPeriod": "Excellent (ASTM D665B Pass)",
+      "biodegradability": "60%"
+    },
+    "image": "/images/products/turbineguard-ge.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "_id": "60d21b4667d0d8992e610c89",
+    "name": "Deido SolarAct-30 (Biodegradable Tracker Actuator Fluid)",
+    "sku": "DD-SA-30",
+    "category": "Green Energy Lubricants",
+    "shortDescription": "Biodegradable synthetic lubricant for solar tracker drive gearboxes and slewing actuator joints.",
+    "longDescription": "Deido SolarAct-30 is a biodegradable, high-adhesion synthetic fluid designed for utility-scale solar trackers. Developed to withstand severe outdoor dust, rain, and extreme temperature fluctuations (from desert heat to freezing nights), it ensures smooth actuation and precise orientation alignment of solar PV arrays while minimizing environmental soil contamination risk.",
+    "features": [
+      "Very high bio-degradability reduces environmental impact of outdoor leakage",
+      "Extremely wide operating temperature range (-30°C to +80°C)",
+      "High shear stability and tackiness prevents run-off and dripping",
+      "Outstanding rust protection in humid, exposed outdoor terrains",
+      "Low dust adhesion characteristics to maintain operational accuracy"
+    ],
+    "specifications": {
+      "viscosityAt40C": "46.0 cSt",
+      "flashPoint": "230°C",
+      "density": "0.92 g/cm³",
+      "rustProtectionPeriod": "24 Months (Outdoor Protected)",
+      "biodegradability": "85%"
+    },
+    "image": "/images/products/solaract-30.jpg",
+    "sdsUrl": "#",
+    "pdsUrl": "#",
+    "isFeatured": false,
+    "isActive": true
+  }
+]
